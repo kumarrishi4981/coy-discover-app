@@ -664,6 +664,15 @@
       "hasLikedCurrentUser": true
     }
   ],
-  "swipes": {},
+  "swipes": {
+    "user_01": "left",
+    "user_02": "left",
+    "user_03": "left",
+    "user_04": "left",
+    "user_05": "left",
+    "user_06": "left",
+    "user_07": "left",
+    "user_08": "left"
+  },
   "matches": []
 }
